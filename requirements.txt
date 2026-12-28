@@ -21,7 +21,7 @@ pybreaker>=1.0.2
 
 # ── Data & cache ────────────────────────────────────────────────────────────
 sqlalchemy>=2.0
-alembic>=1.13
+alembic>=1.20.1
 psycopg[binary]>=3.1
 redis>=5.0
 
